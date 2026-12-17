@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karna Naveen — Websites for Real Businesses</title>
+  <meta
+    name="description"
+    content="Karna Naveen — Independent website creator in Guntur, Andhra Pradesh. Clean, welcoming websites for real estate, hostels, and growing businesses."
+  />
+  <meta name="theme-color" content="#F3F1EA" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Azeret+Mono:wght@400;500&family=Familjen+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles/main.css?v=16" />
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#work">Skip to selected work</a>
+
+  <!-- Opening Name Reveal Curtain & Section Transition Wipe -->
+  <div id="page-curtain" class="curtain is-boot" aria-hidden="true">
+    <div class="curtain-shade"></div>
+    <div class="curtain-panel">
+      <div class="curtain-top">
+        <span class="curtain-brand">KN<span class="curtain-dot">.</span></span>
+        <span class="curtain-meta">PORTFOLIO · GUNTUR, IN</span>
+      </div>
+      <div class="curtain-main">
+        <div id="curtain-label" class="curtain-label"></div>
+        <div class="curtain-role" id="curtain-role">Portfolio</div>
+      </div>
+      <div class="curtain-progress"><span id="curtain-bar"></span></div>
+    </div>
+  </div>
+
+  <!-- Minimal Architectural Background Canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Magnetic Pill Cursor (Desktop fine-pointer) -->
+  <div class="ri-cursor" id="ri-cursor" aria-hidden="true">
+    <div class="ri-cursor-pill" id="ri-cursor-pill"></div>
+  </div>
+
+  <!-- Floating White Optical Lens Cursor (over project images — difference blend) -->
+  <div class="ri-lens" id="ri-lens" aria-hidden="true">
+    <svg class="ri-lens-face" viewBox="0 0 112 112" aria-hidden="true">
+      <circle cx="56" cy="56" r="56" fill="#fff" />
+      <circle cx="56" cy="56" r="17" fill="none" stroke="#000" stroke-width="2" />
+      <circle cx="56" cy="56" r="4.5" fill="#000" />
+    </svg>
+  </div>
+
+  <!-- Studio Header with Eye-Tracking Monogram Mark -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Karna Naveen — Home" data-nav="top" data-nav-label="HOME">
+        <span class="brand-mark" aria-hidden="true">
+          <svg id="kn-eye-svg" viewBox="0 0 58 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g id="kn-left-eye">
+              <circle class="eye-outer" cx="14" cy="14" r="11.5" stroke="currentColor" stroke-width="1.6" />
+              <circle class="eye-inner" cx="20.5" cy="14" r="3" fill="currentColor" />
+            </g>
+            <g id="kn-right-eye">
+              <circle class="eye-outer" cx="44" cy="14" r="11.5" stroke="currentColor" stroke-width="1.6" />
+              <circle class="eye-inner" cx="50.5" cy="14" r="3" fill="#4596DA" />
+            </g>
+          </svg>
+        </span>
+        <span class="brand-name">Karna Naveen<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work" class="nav-link" data-nav="work" data-nav-label="PROJECTS">
+          <span data-roll>Projects</span><sup class="nav-count">06</sup>
+        </a>
+        <a href="#about" class="nav-link" data-nav="about" data-nav-label="ABOUT">
+          <span data-roll>About</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="header-cta" data-nav="contact" data-nav-label="CONTACT" data-cursor="TALK">
+          <span data-roll>Contact</span>
+          <span class="arrow-nudge" aria-hidden="true">↗</span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open menu"
+          aria-haspopup="dialog"
+          aria-controls="studio-menu"
+          aria-expanded="false"
+        >
+          <span data-roll>Menu</span>
+          <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2 6h14M2 12h14" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Studio Slide-Down Navigation Dialog -->
+  <dialog class="studio-menu" id="studio-menu" aria-label="Site navigation">
+    <div class="studio-menu-head">
+      <span>KARNA NAVEEN / INDEX</span>
+      <button type="button" class="studio-menu-close" id="menu-close" aria-label="Close menu">
+        <span>Close</span><span aria-hidden="true">×</span>
+      </button>
+    </div>
+    <nav class="studio-menu-nav" aria-label="Menu navigation">
+      <a href="#top" data-nav="top" data-nav-label="HOME" style="--i:0">
+        <sup>01</sup><span data-roll>Home</span><span aria-hidden="true">↗</span>
+      </a>
+      <a href="#work" data-nav="work" data-nav-label="PROJECTS" style="--i:1">
+        <sup>02</sup><span data-roll>Projects</span><span aria-hidden="true">↗</span>
+      </a>
+      <a href="#about" data-nav="about" data-nav-label="ABOUT" style="--i:2">
+        <sup>03</sup><span data-roll>About</span><span aria-hidden="true">↗</span>
+      </a>
+      <a href="#contact" data-nav="contact" data-nav-label="CONTACT" style="--i:3">
+        <sup>04</sup><span data-roll>Contact</span><span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+    <div class="studio-menu-foot">
+      <span>GUNTUR · ANDHRA PRADESH, INDIA</span>
+      <a href="https://wa.me/918886537184" target="_blank" rel="noopener noreferrer">
+        WhatsApp · +91 88865 37184 ↗
+      </a>
+      <a href="mailto:nvnkarna@gmail.com">
+        Mail · nvnkarna@gmail.com ↗
+      </a>
+    </div>
+  </dialog>
+
+  <main id="top">
+    <!-- 1. HERO — Frameless Portrait + Name + Interactive 3D Parallax Rings -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow" data-fx="type">Guntur, India · Websites for real businesses</p>
+
+          <h1 class="hero-name" id="hero-name">
+            <span class="mask-line"><span>Karna</span></span>
+            <span class="mask-line"><span class="name-oxford">Naveen</span></span>
+          </h1>
+
+          <p class="hero-lead">
+            Clean, welcoming websites that help people understand your business and reach you right away.
+          </p>
+        </div>
+
+        <!-- Frameless portrait with pure 3D orbit rings & sparkle silhouette hover — zero box, zero face change -->
+        <div class="hero-portrait-stage" id="hero-3d-stage">
+          <div class="hero-3d-back" id="hero-3d-back" aria-hidden="true">
+            <div class="hero-spotlight"></div>
+            <div class="hero-orbit hero-orbit-outer"></div>
+            <div class="hero-orbit hero-orbit-inner"></div>
+            <div class="hero-arc-accent"></div>
+          </div>
+          <div class="hero-depth-shadow" id="hero-depth-shadow" aria-hidden="true"></div>
+          <div class="hero-portrait-wrap" id="hero-portrait-wrap">
+            <img
+              src="./assets/photos/naveen-cutout.webp"
+              alt="Karna Naveen"
+              width="801"
+              height="683"
+              class="hero-portrait-img"
+              id="hero-portrait-img"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <canvas
+              id="hero-sparkle-canvas"
+              class="hero-sparkle-canvas"
+              aria-hidden="true"
+            ></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-baseline">
+        <span aria-hidden="true">+</span>
+        <span class="hero-index">GUNTUR, IN</span>
+        <a href="#work" class="hero-scroll-link" data-nav="work" data-nav-label="PROJECTS">
+          <span data-roll>Scroll</span> ↓
+        </a>
+        <span aria-hidden="true">+</span>
+      </div>
+    </section>
+
+    <!-- 2. SELECTED PROJECTS — Ordered 2-Column Editorial Index (rikoutaku.work/projects/ architecture) -->
+    <section id="work" class="projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="projects-intro">
+          <p class="eyebrow" data-fx="type">Karna Naveen / Selected Work</p>
+          <div class="projects-intro-layout">
+            <h2 id="projects-heading" class="projects-title" data-fx="rise">
+              Selected<br /><span class="projects-accent">projects</span><span class="dot-blue">.</span><sup>(06)</sup>
+            </h2>
+            <div class="projects-intro-copy">
+              <p data-fx="sweep">
+                Real businesses.<br />Thoughtful first impressions.
+              </p>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-toolbar">
+          <div class="projects-filters" id="projects-filters" role="group" aria-label="Filter projects"></div>
+          <p class="projects-result">
+            <span id="project-count">06 PROJECTS</span>
+          </p>
+        </div>
+
+        <!-- 2-column ordered grid with 3D perspective tilt, aperture lens hover, glare sweep & velocity skew -->
+        <div class="projects-grid" id="projects-grid" data-skew></div>
+      </div>
+    </section>
+
+    <!-- 3. THE THOUGHT BEHIND THE WORK — Scroll-Scrubbed Statement & Simple Process -->
+    <section id="about" class="thinking-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="thinking-grid">
+          <div class="thinking-head">
+            <p class="eyebrow" data-fx="type">(The thought behind it)</p>
+            <h2 id="about-heading" class="scrub-statement" data-scrub>
+              Every website should feel calm, clear, and effortless from the very first glance.
+            </h2>
+          </div>
+
+          <div class="thinking-body">
+
+            <div id="facts-grid" class="facts-grid"></div>
+          </div>
+        </div>
+
+        <div class="workflow-band">
+          <p class="eyebrow" data-fx="type">(How we work together)</p>
+          <div id="workflow-grid" class="workflow-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CONTACT — WhatsApp, Mail & Call ONLY (no form) -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-head">
+          <p class="eyebrow" data-fx="type">(Contact)</p>
+          <p class="contact-lead" data-fx="sweep">
+            WhatsApp, Mail, or Call.
+          </p>
+        </div>
+
+        <h2 id="contact-heading" class="contact-big-title" data-fx="rise">
+          Let’s make<br />something <span class="projects-accent">lasting.</span>
+        </h2>
+
+        <div class="contact-channels" role="list">
+          <div class="channel-row-wrap" role="listitem">
+            <a
+              href="https://wa.me/918886537184"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-row"
+              data-cursor="CHAT"
+            >
+              <span class="channel-idx">01</span>
+              <span class="channel-name"><span data-roll>WhatsApp</span></span>
+              <span class="channel-value">+91 88865 37184</span>
+              <span class="channel-arrow" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none">
+                  <path d="M4.5 13.5L13.5 4.5M6 4.5h7.5V12" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </span>
+            </a>
+            <span class="channel-copy-slot" aria-hidden="true"></span>
+          </div>
+
+          <div class="channel-row-wrap" role="listitem">
+            <a
+              href="mailto:nvnkarna@gmail.com"
+              class="channel-row"
+              data-cursor="MAIL"
+            >
+              <span class="channel-idx">02</span>
+              <span class="channel-name"><span data-roll>Mail</span></span>
+              <span class="channel-value">nvnkarna@gmail.com</span>
+              <span class="channel-arrow" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none">
+                  <path d="M4.5 13.5L13.5 4.5M6 4.5h7.5V12" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </span>
+            </a>
+            <button type="button" class="copy-btn channel-copy" data-copy="nvnkarna@gmail.com">Copy</button>
+          </div>
+
+          <div class="channel-row-wrap" role="listitem">
+            <a
+              href="tel:+918886537184"
+              class="channel-row"
+              data-cursor="CALL"
+            >
+              <span class="channel-idx">03</span>
+              <span class="channel-name"><span data-roll>Call</span></span>
+              <span class="channel-value">+91 88865 37184</span>
+              <span class="channel-arrow" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none">
+                  <path d="M4.5 13.5L13.5 4.5M6 4.5h7.5V12" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </span>
+            </a>
+            <button type="button" class="copy-btn channel-copy" data-copy="+918886537184">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="footer-brand" data-nav="top" data-nav-label="HOME">
+        Karna Naveen<span>.</span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="#work" data-nav="work" data-nav-label="PROJECTS"><span data-roll>Projects</span></a>
+        <a href="#about" data-nav="about" data-nav-label="ABOUT"><span data-roll>About</span></a>
+        <a href="#contact" data-nav="contact" data-nav-label="CONTACT"><span data-roll>Contact</span></a>
+      </nav>
+      <button type="button" class="back-top" id="back-to-top">
+        <span data-roll>Back to top</span> ↑
+      </button>
+      <span class="footer-copy">Karna Naveen</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/app.js?v=16"></script>
+</body>
+</html>
